@@ -67,7 +67,6 @@ export REACTANT_GPU=cuda
 export REACTANT_GPU_VERSION=13.1
 
 export TACC_TASKS_PER_NODE=1
-export XLA_FLAGS="--xla_gpu_shard_autotuning=false \${XLA_FLAGS:-}"
 
 export GB25_COMMS_OPT=$(comm)
 
